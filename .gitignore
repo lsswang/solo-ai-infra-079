@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# 测试/缓存
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 验收与运行产物(由 scripts/verify_gates.py 与 CLI 生成)
+run/
+/tmp/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
